@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "sowjanya",
+        "bloodType": "O+",
+        "company": "Virtusa",
+        "age": 25
+    },
+    {
+        "id": 2,
+        "name": "John Doe",
+        "age": 28,
+        "company": "Google",
+        "bloodType": "A+"
+    },
+    {
+        "id": 3,
+        "name": "Jane Smith",
+        "age": 32,
+        "company": "Microsoft",
+        "bloodType": "B+"
+    },
+    {
+        "id": 4,
+        "name": "Robert Brown",
+        "age": 45,
+        "company": "Amazon",
+        "bloodType": "O-"
+    }
+]

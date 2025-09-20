@@ -1,0 +1,63 @@
+{
+  "students": [
+    {
+      "name": "updated",
+      "id": "6"
+    },
+    {
+      "id": "7",
+      "name": "Alice",
+      "college": "update successfully"
+    },
+    {
+      "id": "8",
+      "name": "Bob",
+      "college": "XYZ College"
+    },
+    {
+      "id": "9",
+      "name": "Charlie",
+      "college": "LMN Institute"
+    },
+    {
+      "id": "10",
+      "name": "Alice",
+      "college": "ABC University"
+    },
+    {
+      "id": "11",
+      "name": "Bob",
+      "college": "XYZ College"
+    },
+    {
+      "id": "12",
+      "name": "Charlie",
+      "college": "LMN Institute"
+    },
+    {
+      "id": "33d3",
+      "name": "pavani",
+      "college": "korm"
+    },
+    {
+      "id": "1493",
+      "name": "bharu",
+      "college": "asd"
+    },
+    {
+      "id": "2a34",
+      "name": "sivaji",
+      "college": "ksrm"
+    },
+    {
+      "id": "2221",
+      "name": "sowjanya",
+      "college": "Achaariii"
+    },
+    {
+      "id": "163c",
+      "name": "bhargavi",
+      "college": "QQQQ"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "3",
+      "title": "shirt",
+      "type": "cotton",
+      "cost": 200
+    },
+    {
+      "id": "4",
+      "title": "tshirt",
+      "type": "banian",
+      "cost": 500
+    },
+    {
+      "id": "ac46",
+      "title": "saree",
+      "type": "silk",
+      "cost": "600"
+    },
+    {
+      "id": "6ced",
+      "title": "lehanga",
+      "type": "normal",
+      "cost": "5500"
+    }
+  ]
+}
